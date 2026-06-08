@@ -1,0 +1,4 @@
+interface:
+  display_name: "Karpathy Second Brain"
+  short_description: "Create and maintain a Karpathy-style LLM Wiki second brain."
+  default_prompt: "Create a second-brain folder using the Karpathy LLM Wiki pattern."

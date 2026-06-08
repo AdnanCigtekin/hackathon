@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fullstack DDD Task Packs"
+  short_description: "Plan DDD fullstack packs for mini agents."
+  default_prompt: "Create a medium-grain DDD task backlog for this fullstack app."

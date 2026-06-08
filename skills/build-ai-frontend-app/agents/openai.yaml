@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build AI Frontend App"
+  short_description: "React/Tailwind app base for AI UI"
+  default_prompt: "Use $build-ai-frontend-app to create a greenfield React frontend with TypeScript, Tailwind CSS, shadcn-style local components, and Radix UI primitives."

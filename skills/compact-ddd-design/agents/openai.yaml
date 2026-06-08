@@ -1,0 +1,4 @@
+interface:
+  display_name: "Compact DDD Design"
+  short_description: "Create concise DDD design docs from a reusable skeleton."
+  default_prompt: "Use this skill to draft compact DDD docs for a product or system."

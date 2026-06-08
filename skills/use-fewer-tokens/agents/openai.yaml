@@ -1,0 +1,4 @@
+interface:
+  display_name: "Use Fewer Tokens"
+  short_description: "Minimize token use without losing correctness."
+  default_prompt: "Use this skill to complete the task with lower token usage while preserving quality."

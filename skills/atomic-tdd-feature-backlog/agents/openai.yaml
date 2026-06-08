@@ -1,0 +1,4 @@
+interface:
+  display_name: "Atomic TDD Feature Backlog"
+  short_description: "Compact TDD feature task lists."
+  default_prompt: "Use $atomic-tdd-feature-backlog to create a compact atomic TDD backlog from the current project context."

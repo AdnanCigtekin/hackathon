@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f7f2e8;
+  --background-muted: #dfe9dd;
+  --foreground: #17201b;
+  --muted-foreground: #647067;
+  --card: #fffaf0;
+  --card-foreground: #17201b;
+  --primary: #0f6b4f;
+  --primary-foreground: #f8fff9;
+  --secondary: #f0d36d;
+  --secondary-foreground: #2c2204;
+  --border: #d8ccb5;
+  --input: #e7ddc8;
+  --ring: #0f6b4f;
+  --brand-glow: rgba(15, 107, 79, 0.24);
+  font-family:
+    "Fraunces",
+    "Aptos",
+    "Segoe UI",
+    sans-serif;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-background-muted: var(--background-muted);
+  --color-foreground: var(--foreground);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}

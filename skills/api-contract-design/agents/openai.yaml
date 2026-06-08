@@ -1,0 +1,4 @@
+interface:
+  display_name: "API Contract Design"
+  short_description: "Create compact backend-frontend API contracts from DDD docs."
+  default_prompt: "Use this skill to generate a concise backend-frontend API contract from DDD docs."
